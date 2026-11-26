@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Job Application Form</h1>
+        <form>
+            <label for="name"><b>Full Name</b></label>
+            <input id="name" type="text" placeholder="Sandra Anne Htay" required>
+
+            <label for="email"><b>Email Address</b></label>
+            <input id="email" type="email" placeholder="sandrahy@gmail.com" required>
+
+            <label for="position"><b>Position</b></label>
+            <select id="position" type="select">
+                <option value="">---Select One---</option>
+                <option value="data-analyst">Data Analyst</option>
+                <option value="software-developer">Software Developer</option>
+                <option value="it-technician">IT Technician</option>
+                <option value="backend-engineer">Backend Engineer</option>
+                <option value="software-engineer">Software Engineer</option>
+            </select>
+
+            <fieldset class="radio-group">
+                <legend><b>Availability</b></legend>
+                <input id="part-time" name="availability" type="radio" checked>Part-Time
+                <label for="part-time"></label>
+                <input id="full-time" name="availability" type="radio" checked>Full-Time
+                <label for="full-time"></label>
+            </fieldset>
+
+            <fieldset class="message">
+                <legend><b>Why do you want this job?</b></legend>
+                <label for="message"></label>
+                <textarea id="message" type="text" rows="4" cols="55" placeholder="Write about why this job interests you..." required></textarea>
+            </fieldset>
+
+            <button class="submit" type="submit">Submit!</button>
+        </form>
+    </div>
+
+</body>
+</html>

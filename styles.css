@@ -1,0 +1,119 @@
+.container {
+    background-color: rgba(240, 240, 230);
+    border: 3px solid black;
+    width: 85vw;
+    padding-left: 25px;
+    padding-bottom: 40px;
+    margin: auto;
+    border-radius: 10px;
+    
+  }
+  
+  h1 {
+    text-align: center;
+  }
+  
+  input::placeholder {
+    font-style: italic;
+    color: grey;
+    padding-left: 5px;
+  }
+  
+  textarea::placeholder {
+    font-style: italic;
+    text-align: center;
+  }
+  
+  input {
+    border-radius: 10px;
+  }
+  
+  
+  fieldset {
+    border: 2px dotted black;
+    padding: 19px;
+    border-radius: 10px;
+    margin-right: 20px;
+    
+  }
+  
+  .message {
+    margin-top: 20px;
+  }
+  
+  
+  label, legend {
+    text-align: left;
+    display: flex;
+    margin-bottom: 3px;
+  }
+  
+  #name, #email {
+    width: 55%;
+    height: 23px;
+    font-size: 16px;
+    font-family: sans-serif;
+    padding: 2px;
+    margin-bottom: 20px;
+  }
+  
+  #position {
+    width: 40%;
+    text-align: center;
+    height: 23px;
+    font-size: 13px;
+    margin-bottom: 25px;
+  }
+  
+  textarea {
+    margin: auto;
+    border-radius: 5px;
+  }
+  
+  button {
+    margin-top: 35px;
+    width: 100px;
+    height: 35px;
+    font-size: 15px;
+    background-color: rgb(149, 59, 59);
+    color: rgba(244, 233, 111);
+  }
+  
+  select {
+    border-radius: 10px;
+  }
+  
+  input:invalid, select:invalid, textarea:invalid {
+    border: 2px solid red;
+  }
+  
+  input:valid, select:valid, textarea:valid {
+    border: 2px dashed green;
+  }
+  
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: orange;
+  }
+  
+  button:hover {
+    background-color: yellow;
+  }
+  
+  .radio-group input[type="radio"]:checked{
+    background-color: rgb(45, 17, 123);
+    border-color: red;
+    box-shadow:  2px 2px 2px rgb(45, 17, 123);
+  }
+  
+  input:first-of-type {
+    border: 2px solid rgb(50, 202, 225);
+  }
+  
+  .radio-group label:checked {
+    color: blue;
+  }
+  
+  .radio-group input[type="radio"]:checked + label {
+    color: blue;
+  }
